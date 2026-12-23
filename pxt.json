@@ -1,0 +1,13 @@
+{
+    "name": "microbit-uart",
+    "version": "0.0.1",
+    "description": "UART communication for micro:bit Arcade",
+    "dependencies": {
+        "device": "*",
+        "serial": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "public": true
+}
