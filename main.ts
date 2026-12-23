@@ -11,8 +11,8 @@ namespace microbitUART {
     //% weight=100
     export function begin(): void {
         serial.redirect(
-            SerialPin.P0,
-            SerialPin.P1,
+            pins.P0
+            pins.P1,
             BaudRate.BaudRate9600
         )
     }
