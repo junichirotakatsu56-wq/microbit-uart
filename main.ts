@@ -1,20 +1,31 @@
 /**
  * micro:bit V2 UART
+ * MakeCode Arcade UART Extension
  */
+
 //% color=#0066CC icon="\uf1eb" block="UART通信"
 namespace microbitUART {
 
     /**
      * UART通信を開始
+     * TX = P0
+     * RX = P1
+     * BaudRate = 9600
      */
     //% block="UART通信を開始 TX=P0 RX=P1 速度9600"
     //% weight=100
     export function begin(): void {
-        serial.redirect(
-            pins.P0,
-            pins.P1,
-            BaudRate.BaudRate9600
-        )
+
+        const tx = pins.pinByCfg(DAL.CFG_PIN_P0)
+        const rx = pins.pinByCfg(DAL.CFG_PIN_P1)
+
+        if (tx && rx) {
+            serial.redirect(
+                tx,
+                rx,
+                BaudRate.BaudRate9600
+            )
+        }
     }
 
     /**
