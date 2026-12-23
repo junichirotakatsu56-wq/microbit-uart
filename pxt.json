@@ -1,7 +1,7 @@
 {
     "name": "microbit-uart",
-    "version": "0.0.1",
-    "description": "UART communication for micro:bit Arcade",
+    "version": "0.0.4",
+    "description": "UART communication for micro:bit V2 Arcade",
     "dependencies": {
         "device": "*",
         "serial": "*"
